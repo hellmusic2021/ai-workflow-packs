@@ -50,8 +50,9 @@ loop covers quotes, deliveries, and follow-ups (prompts 02–04).
 ## 4. Learn from the examples / 用 examples/ (ongoing)
 
 `examples/` holds four filled prompts and their outputs: a wedding
-enquiry, a family-session quote, a wedding delivery — one couple
-runs through the whole lifecycle — plus a follow-up nudge. Each
+enquiry, a family-session quote, a wedding gallery delivery, and a
+follow-up nudge. Examples 01 and 03 follow the same couple through
+the enquiry-to-delivery arc; example 02 is a different client. Each
 carries a Verification section with the real LLM run behind it,
 raw output included, so you can see what "good" looks like and
 where to tweak. Read one before your first run of each prompt.

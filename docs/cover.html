@@ -1,0 +1,133 @@
+<!doctype html>
+<!-- Client Communication Pack — Gumroad cover card: 1280x720.
+     Reproducible source: re-render with docs\shot.js (CDP, deterministic
+     viewport), e.g.
+       node docs\shot.js docs\cover.html docs\cover-1280x720.png 1280 720
+     Visual spec (per the listing notes): typographic cover — pack name +
+     the four email names as the main visual; the right stage shows one
+     prompt card feeding the four emails, excerpts taken from the real
+     LLM runs kept in docs\raw-outputs. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>client-communication-pack cover 1280x720</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; }
+  body {
+    background: #f2efe7;
+    color: #26231c;
+    font-family: -apple-system, "SF Pro Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    display: grid;
+    grid-template-columns: 540px 1fr;
+  }
+  .cjk { font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif; }
+
+  /* left: type column */
+  .type { padding: 68px 44px 52px 64px; display: flex; flex-direction: column; }
+  .kicker {
+    font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: #6f6a5c; margin: 0 0 26px;
+  }
+  h1 {
+    margin: 0 0 14px; font-size: 38px; line-height: 1.14; font-weight: 650;
+    letter-spacing: -0.015em;
+  }
+  .sub { font-size: 19px; font-weight: 550; color: #26231c; margin: 0 0 10px; }
+  .tc { font-size: 15px; color: #6f6a5c; margin: 0 0 30px; }
+  ul { margin: 0 0 auto; padding: 0; list-style: none; }
+  li {
+    font-size: 14px; line-height: 1.5; color: #26231c;
+    padding: 7px 0 7px 18px; position: relative;
+  }
+  li::before {
+    content: ""; position: absolute; left: 0; top: 15px;
+    width: 8px; height: 1px; background: #6f6a5c;
+  }
+  .foot {
+    margin-top: 32px; padding-top: 16px; border-top: 1px solid #d8d2c2;
+    font-size: 11px; letter-spacing: 0.08em; color: #6f6a5c;
+  }
+
+  /* right: prompt card -> four email cards */
+  .stage {
+    display: flex; flex-direction: column; justify-content: center;
+    gap: 16px; padding: 44px 52px 44px 12px; height: 720px;
+  }
+  .prompt-card {
+    background: #26231c; color: #f2efe7; border-radius: 10px;
+    padding: 20px 24px 22px;
+  }
+  .pc-label {
+    margin: 0 0 12px; font-size: 10px; letter-spacing: 0.16em;
+    text-transform: uppercase; color: #b8b2a0;
+  }
+  .pc-body {
+    margin: 0 0 10px; font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
+    font-size: 12.5px; line-height: 1.7;
+  }
+  .pc-body:last-child { margin-bottom: 0; }
+  .ph { color: #e8b04b; }
+  .flow {
+    text-align: center; font-size: 12px; letter-spacing: 0.06em;
+    color: #6f6a5c;
+  }
+  .flow .arrow { display: block; font-size: 16px; margin-bottom: 2px; color: #9a937f; }
+  .emails { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .email-card {
+    background: #fffdf8; border: 1px solid #d8d2c2; border-radius: 8px;
+    padding: 12px 14px 13px;
+  }
+  .tag {
+    margin: 0 0 6px; font-size: 10px; letter-spacing: 0.12em;
+    text-transform: uppercase; color: #6f6a5c;
+  }
+  .tag b { color: #a06e1f; font-weight: 700; margin-right: 4px; }
+  .email-card .body { margin: 0; font-size: 12px; line-height: 1.5; color: #4a463a; }
+</style>
+</head>
+<body>
+  <div class="type">
+    <p class="kicker">AI Workflow Packs &middot; for photographers</p>
+    <h1>The Client<br>Communication Pack</h1>
+    <p class="sub">Fill your facts once. Run. Tweak. Send.</p>
+    <p class="tc cjk" lang="zh-Hant">查詢、報價、交相、跟進——四封 email，一個 prompt 包。</p>
+    <ul>
+      <li>4 prompts — enquiry reply, quote, delivery, follow-up</li>
+      <li>Filled examples verified by real LLM runs — raw outputs included</li>
+      <li>10-minute HOW-TO — ChatGPT, Claude, or any chat AI</li>
+      <li>No app, no subscription, no code — plain markdown you own</li>
+    </ul>
+    <p class="foot">ai-workflow-packs &middot; one studio per purchase</p>
+  </div>
+  <div class="stage">
+    <div class="prompt-card">
+      <p class="pc-label">Prompt — fill once, reuse forever</p>
+      <p class="pc-body">You are my email-writing assistant. I am a <span class="ph">{{niche}}</span> photographer working as <span class="ph">{{business name}}</span>, based in <span class="ph">{{location}}</span>.</p>
+      <p class="pc-body">MY BUSINESS FACTS — use only these; never invent:<br>
+      - Services and starting prices: <span class="ph">{{&hellip;}}</span><br>
+      - Booking process: <span class="ph">{{&hellip;}}</span><br>
+      - My tone: <span class="ph">{{&hellip;}}</span></p>
+    </div>
+    <p class="flow"><span class="arrow">&darr;</span>the full client arc, one email at a time</p>
+    <div class="emails">
+      <div class="email-card">
+        <p class="tag"><b>01</b>Enquiry reply</p>
+        <p class="body">&ldquo;I can tentatively hold 12 September 2027 for you&hellip;&rdquo;</p>
+      </div>
+      <div class="email-card">
+        <p class="tag"><b>02</b>Quote / proposal</p>
+        <p class="body">&ldquo;I recommend the Full Family Story&hellip; Total: $990.&rdquo;</p>
+      </div>
+      <div class="email-card">
+        <p class="tag"><b>03</b>Delivery</p>
+        <p class="body">&ldquo;Your private online gallery from 12 Sep 2027 is ready.&rdquo;</p>
+      </div>
+      <div class="email-card">
+        <p class="tag"><b>04</b>Follow-up</p>
+        <p class="body">&ldquo;No pressure&mdash;just reply &lsquo;hold&rsquo; if it still fits.&rdquo;</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

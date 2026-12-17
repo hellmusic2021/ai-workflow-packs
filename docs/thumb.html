@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- Client Communication Pack — Gumroad thumbnail card: 600x600.
+     Reproducible source, same pipeline as docs\cover.html:
+       node docs\shot.js docs\thumb.html docs\thumb-600x600.png 600 600
+     Motif mirrors the cover: a prompt card over the four email names. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>client-communication-pack thumb 600x600</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 600px; height: 600px; overflow: hidden; }
+  body {
+    background: #f2efe7; color: #26231c;
+    font-family: -apple-system, "SF Pro Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    display: flex; flex-direction: column;
+  }
+  .shot { background: #26231c; color: #f2efe7; padding: 34px 40px 30px; }
+  .pc-label {
+    margin: 0 0 12px; font-size: 10px; letter-spacing: 0.16em;
+    text-transform: uppercase; color: #b8b2a0;
+  }
+  .pc-body {
+    margin: 0 0 8px; font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
+    font-size: 14px; line-height: 1.65;
+  }
+  .pc-body:last-child { margin-bottom: 0; }
+  .ph { color: #e8b04b; }
+  .type {
+    flex: 1; display: flex; flex-direction: column;
+    justify-content: center; padding: 0 40px;
+  }
+  .kicker {
+    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: #6f6a5c; margin: 0 0 10px;
+  }
+  .name { font-size: 34px; line-height: 1.15; font-weight: 650; letter-spacing: -0.015em; margin: 0 0 20px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+  .chip {
+    border: 1px solid #d8d2c2; border-radius: 999px; background: #fffdf8;
+    padding: 5px 12px; font-size: 12px; color: #4a463a; white-space: nowrap;
+  }
+  .chip b { color: #a06e1f; font-weight: 700; margin-right: 4px; }
+</style>
+</head>
+<body>
+  <div class="shot">
+    <p class="pc-label">Prompt &middot; fill once, reuse forever</p>
+    <p class="pc-body">I am a <span class="ph">{{niche}}</span> photographer working as <span class="ph">{{business name}}</span>.</p>
+    <p class="pc-body">MY FACTS — use only these; never invent:</p>
+  </div>
+  <div class="type">
+    <p class="kicker">AI Workflow Packs</p>
+    <p class="name">Client Communication Pack</p>
+    <p class="chips">
+      <span class="chip"><b>01</b>Enquiry</span>
+      <span class="chip"><b>02</b>Quote</span>
+      <span class="chip"><b>03</b>Delivery</span>
+      <span class="chip"><b>04</b>Follow-up</span>
+    </p>
+  </div>
+</body>
+</html>

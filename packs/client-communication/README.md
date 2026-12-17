@@ -60,6 +60,11 @@ real LLM run behind it — run metadata, the raw output verbatim,
 word counts against the prompt's caps, and a buyer's-eye check.
 Full guide: [HOW-TO.md](HOW-TO.md).
 
+Rerun any example yourself: the rerun script
+(`docs/run-examples.ps1`), raw outputs, and the run manifest ship
+with the product's public repo —
+<https://github.com/hellmusic2021/ai-workflow-packs>.
+
 ## Language / 語言
 
 - Prompt bodies and example emails: **English** — paste-and-use for
@@ -78,5 +83,5 @@ Full guide: [HOW-TO.md](HOW-TO.md).
 - Don't resell the files as-is (a portfolio of your own prompts is
   fine; this pack verbatim is not).
 - One photographer or studio per purchase. *(Confirmed — shared buyer
-  license: [LICENSE.md](../LICENSE.md), one studio per purchase;
-  the license file is copied into this repo's root.)*
+  license: LICENSE.md ships at the top level of this zip (one studio
+  per purchase); the same file also sits at this repo's root.)*

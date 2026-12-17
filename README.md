@@ -24,7 +24,7 @@ Case：prompt pack 兩個月賺第一個 $1,000（Simple Scale）。
 ## 定價建議
 
 - **$19–$39** 起步；可兼任另外兩條產品線嘅入口貨／lead magnet
-- Fee：$19+ 避開 cheap-product 固定費問題；Payhip free（5%）係低成本場
+- Fee：$19+ 避開 cheap-product 固定費問題；場已收口＝**Gumroad**（owner 拍板，見「下一步」§3）
 
 ## 第一個 pack 主題（2026-12-18 揀選）
 
@@ -39,7 +39,7 @@ Case：prompt pack 兩個月賺第一個 $1,000（Simple Scale）。
 
 ### 語言模式（揀選：英文本文＋繁中註釋層）
 
-- Prompt 本文與示例輸出用**英文**：Payhip／Gumroad 主市場係英文，買家貼上即用；同 `..\portfolio-templates\` demo 文案慣例一致。
+- Prompt 本文與示例輸出用**英文**：Gumroad 主市場係英文，買家貼上即用；同 `..\portfolio-templates\` demo 文案慣例一致。
 - 用途、placeholder 說明、貼士加**繁中層**：owner 複核同買家在地化都方便。
 - 全雙語兩份完整 prompt 會令骨架工作量翻倍——註釋層先攞八成價值；完整中文版排入下一步。
 

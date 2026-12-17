@@ -24,8 +24,8 @@ Write my quote / proposal email.
 
 WHAT THE CLIENT NEEDS (from the enquiry or our call):
 """
-{{summarize: date, location, hours, coverage, guest count, extras,
-budget mentioned}}
+{{summarize: client name, date, location, hours, coverage, guest
+count, extras, budget mentioned}}
 """
 
 MY OFFER — use only these:
@@ -55,7 +55,7 @@ After the email, suggest 3 subject lines.
 | Placeholder | What to fill / 填什麼 | Example |
 |---|---|---|
 | `{{niche}}` / `{{business name}}` | Same as Prompt 01 / 同 Prompt 01 | `wedding` / `Ellison Photography` |
-| `WHAT THE CLIENT NEEDS` block | Their facts in your words / 用你嘅字講佢嘅需要 | `12 Sep 2027, barn venue near Portland, 80 guests, full day, budget $900-1000` |
+| `WHAT THE CLIENT NEEDS` block | Their facts in your words / 用你嘅字講佢嘅需要 | `Daniel Reyes; 12 Sep 2027, barn venue near Portland, 80 guests, full day, budget $900-1000` |
 | `{{packages...}}` | Your real packages / 你嘅真實方案 | `Full Family Story $850: up to 4h, two locations, 120+ images, print release` |
 | `{{add-ons...}}` | Add-on prices / 附加服務價 | `Holiday card design and ordering $140` |
 | `{{terms...}}` / `{{validity}}` | Deposit and validity / 訂與有效期 | `50% deposit; balance on delivery; valid 30 days` |

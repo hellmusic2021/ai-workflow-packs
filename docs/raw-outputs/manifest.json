@@ -13,11 +13,11 @@
         "file":  "02-quote-proposal.raw.txt",
         "model":  "qwen3.8-next-flash",
         "temperature":  0.7,
-        "ran_at":  "2026-12-18 04:16:14 +08:00",
-        "elapsed_seconds":  9.1,
-        "prompt_tokens":  454,
-        "completion_tokens":  2054,
-        "words_total":  201
+        "ran_at":  "2026-12-18 04:17:59 +08:00",
+        "elapsed_seconds":  14.9,
+        "prompt_tokens":  464,
+        "completion_tokens":  3302,
+        "words_total":  192
     },
     {
         "file":  "03-delivery-email.raw.txt",

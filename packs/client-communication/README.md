@@ -6,7 +6,7 @@
 >
 > Status: v0.2 — examples verified by real LLM runs (2026-12-18).
 > Part of **AI Workflow Packs** — see the [product-line
-> README](../../README.md).
+> README](https://hellmusic2021.github.io/ai-workflow-packs/).
 
 ## What this is / 這是什麼
 
@@ -63,8 +63,8 @@ Full guide: [HOW-TO.md](HOW-TO.md).
 ## Language / 語言
 
 - Prompt bodies and example emails: **English** — paste-and-use for
-  the main sales market (Payhip／Gumroad), consistent with the
-  product line's buyer-facing copy.
+  the main sales market (Gumroad), consistent with the product
+  line's buyer-facing copy.
 - Section notes, placeholder tables, and tips: **English +
   Traditional Chinese** — so you can review, adapt, and localise.
 - Full Chinese versions of the prompts are the first planned
@@ -78,5 +78,5 @@ Full guide: [HOW-TO.md](HOW-TO.md).
 - Don't resell the files as-is (a portfolio of your own prompts is
   fine; this pack verbatim is not).
 - One photographer or studio per purchase. *(Confirmed — shared buyer
-  license: [LICENSE.md](../../LICENSE.md), one studio per purchase;
+  license: [LICENSE.md](../LICENSE.md), one studio per purchase;
   the license file is copied into this repo's root.)*

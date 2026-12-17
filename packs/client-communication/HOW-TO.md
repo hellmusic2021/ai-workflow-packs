@@ -49,11 +49,12 @@ loop covers quotes, deliveries, and follow-ups (prompts 02–04).
 
 ## 4. Learn from the examples / 用 examples/ (ongoing)
 
-`examples/` holds three filled prompts and their real outputs: a
-wedding enquiry, a family-session quote, and a wedding delivery —
-one couple runs through the whole lifecycle. Read one before your
-first run of each prompt: it shows what "good" looks like and
-where to tweak.
+`examples/` holds four filled prompts and their outputs: a wedding
+enquiry, a family-session quote, a wedding delivery — one couple
+runs through the whole lifecycle — plus a follow-up nudge. Each
+carries a Verification section with the real LLM run behind it,
+raw output included, so you can see what "good" looks like and
+where to tweak. Read one before your first run of each prompt.
 
 ## FAQ
 

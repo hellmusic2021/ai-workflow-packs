@@ -4,8 +4,9 @@
 > from first enquiry to delivery and follow-up.
 > 繁中：攝影師 client email 的 AI prompt 包：查詢回覆、報價、交相信、跟進信。
 >
-> Status: v0.1 MVP skeleton (2026-12-18). Part of **AI Workflow
-> Packs** — see the [product-line README](../../README.md).
+> Status: v0.2 — examples verified by real LLM runs (2026-12-18).
+> Part of **AI Workflow Packs** — see the [product-line
+> README](../../README.md).
 
 ## What this is / 這是什麼
 
@@ -38,9 +39,10 @@ code — just markdown you paste into ChatGPT or Claude.
 | `prompts/02-quote-proposal.md` | Turn client needs into a quote email that closes |
 | `prompts/03-delivery-email.md` | Deliver the gallery, set next steps, ask for review |
 | `prompts/04-follow-up.md` | Unanswered enquiry, post-delivery check-in, review/referral |
-| `examples/01-enquiry-reply.md` | Filled prompt + the email that came out (wedding enquiry) |
-| `examples/02-quote-proposal.md` | Filled prompt + output (family-session quote) |
-| `examples/03-delivery-email.md` | Filled prompt + output (wedding gallery delivery) |
+| `examples/01-enquiry-reply.md` | Filled prompt + the email that came out + real-run verification (wedding enquiry) |
+| `examples/02-quote-proposal.md` | Filled prompt + output + real-run verification (family-session quote) |
+| `examples/03-delivery-email.md` | Filled prompt + output + real-run verification (wedding gallery delivery) |
+| `examples/04-follow-up.md` | Follow-up nudge (Scenario A) — the raw LLM run is the record |
 
 ## How it works / 點用
 
@@ -53,7 +55,10 @@ code — just markdown you paste into ChatGPT or Claude.
 
 The files in `examples/` show a full filled prompt and its output,
 so you can see exactly what "good" looks like before your first
-run. Full guide: [HOW-TO.md](HOW-TO.md).
+run. Every example also carries a **Verification** section: the
+real LLM run behind it — run metadata, the raw output verbatim,
+word counts against the prompt's caps, and a buyer's-eye check.
+Full guide: [HOW-TO.md](HOW-TO.md).
 
 ## Language / 語言
 

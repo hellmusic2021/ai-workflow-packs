@@ -43,7 +43,7 @@ Case：prompt pack 兩個月賺第一個 $1,000（Simple Scale）。
 - 用途、placeholder 說明、貼士加**繁中層**：owner 複核同買家在地化都方便。
 - 全雙語兩份完整 prompt 會令骨架工作量翻倍——註釋層先攞八成價值；完整中文版排入下一步。
 
-## 第一個 pack：client-communication（MVP 骨架）
+## 第一個 pack：client-communication（MVP＋real-LLM 驗證）
 
 `packs/client-communication/` — 每單 photography job 都要行嘅四封 client email：
 enquiry 回覆、報價／proposal、交相信、跟進信。

@@ -72,6 +72,7 @@ packs/client-communication/
 | 檔案 | 職責 |
 |---|---|
 | `README.md` | 本檔：產品線定位、市場調研、主題揀選、pack 說明、檔案清單、下一步 |
+| `LICENSE.md` | 共用買家條款（one studio per purchase；原檔＝`..\gumroad-listing\LICENSE.md`） |
 | `log.md` | 結構化變更記錄（AGENTS.md §5） |
 | `packs/client-communication/README.md` | Pack 說明頁：入面有咩、俾邊個、點用、語言、license |
 | `packs/client-communication/HOW-TO.md` | 購買者說明：十分鐘 quickstart、調聲、FAQ |
@@ -82,6 +83,6 @@ packs/client-communication/
 
 1. ~~揀第一個 pack 主題~~ → done（client communication，見上）
 2. ~~寫 pack（prompt＋用法＋例子）~~ → **MVP 骨架 done**：結構＋4 prompts＋3 示例＋買家說明
-3. Payhip／Gumroad 上架（邊個場、listing copy＝owner 決定）；cross-sell：掛喺 `..\portfolio-templates\` 產品頁同 `..\client-gallery\` 頁（交相信 ↔ 選相交相工具係同一個 job moment）
+3. **上架**：~~Payhip／Gumroad 上架（邊個場、listing copy＝owner 決定）~~ → **Gumroad 首場已定**（owner 拍板）：listing copy 就緒＝`..\gumroad-listing\`（paste-ready，等 owner 開帳號上架）；cross-sell：掛喺 `..\portfolio-templates\` 產品頁同 `..\client-gallery\` 頁（交相信 ↔ 選相交相工具係同一個 job moment）
 4. Pack 擴充（上架後）：booking-confirmation prompt；完整中文版 prompts；niche 分支（wedding-only／family-only）
-5. 殘留：license 條款（one studio per purchase?）待 owner 確認；示例 email 係英文市場場景，中文市場版往後加
+5. 殘留：~~license 條款（one studio per purchase?）待 owner 確認~~ → **owner 已確認**：共用 LICENSE（one studio per purchase）＝`LICENSE.md`（原檔＝`..\gumroad-listing\LICENSE.md`）；示例 email 係英文市場場景，中文市場版往後加

@@ -72,5 +72,6 @@ run. Full guide: [HOW-TO.md](HOW-TO.md).
   language.
 - Don't resell the files as-is (a portfolio of your own prompts is
   fine; this pack verbatim is not).
-- One photographer or studio per purchase. *(Final terms to be
-  confirmed at listing time — owner decision.)*
+- One photographer or studio per purchase. *(Confirmed — shared buyer
+  license: [LICENSE.md](../../LICENSE.md), one studio per purchase;
+  the license file is copied into this repo's root.)*

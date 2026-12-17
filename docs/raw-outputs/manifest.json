@@ -1,0 +1,42 @@
+[
+    {
+        "file":  "01-enquiry-reply.raw.txt",
+        "model":  "qwen3.8-next-flash",
+        "temperature":  0.7,
+        "ran_at":  "2026-12-18 04:16:05 +08:00",
+        "elapsed_seconds":  30.6,
+        "prompt_tokens":  446,
+        "completion_tokens":  5685,
+        "words_total":  153
+    },
+    {
+        "file":  "02-quote-proposal.raw.txt",
+        "model":  "qwen3.8-next-flash",
+        "temperature":  0.7,
+        "ran_at":  "2026-12-18 04:16:14 +08:00",
+        "elapsed_seconds":  9.1,
+        "prompt_tokens":  454,
+        "completion_tokens":  2054,
+        "words_total":  201
+    },
+    {
+        "file":  "03-delivery-email.raw.txt",
+        "model":  "qwen3.8-next-flash",
+        "temperature":  0.7,
+        "ran_at":  "2026-12-18 04:16:22 +08:00",
+        "elapsed_seconds":  8.8,
+        "prompt_tokens":  355,
+        "completion_tokens":  2095,
+        "words_total":  116
+    },
+    {
+        "file":  "04-follow-up.raw.txt",
+        "model":  "qwen3.8-next-flash",
+        "temperature":  0.7,
+        "ran_at":  "2026-12-18 04:16:36 +08:00",
+        "elapsed_seconds":  13,
+        "prompt_tokens":  330,
+        "completion_tokens":  3014,
+        "words_total":  89
+    }
+]

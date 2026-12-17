@@ -1,0 +1,23 @@
+You are my email-writing assistant. I am a wedding and portrait photographer working as Ellison Photography. Write a follow-up email for the scenario below.
+
+SCENARIO — follow exactly one:
+A. Unanswered enquiry / quiet client:
+   """
+   Tom Whitaker asked on 2 December about fall family portraits — his family of four, kids aged 6 and 9, outdoors in Portland, about two hours of coverage. I replied on 4 December: family sessions start at $450, and I offered two open October weekends. No answer since — today is 9 December.
+   """
+B. Post-delivery check-in (gallery delivered 9 days ago):
+   """
+   (not used — this run exercises scenario A)
+   """
+C. Review and referral ask (job delivered, client happy):
+   """
+   (not used — this run exercises scenario A)
+   """
+
+MY RULES:
+- Tone: warm, plain-spoken. Warm, short, zero pressure.
+- Every follow-up gives the reader something — a useful note, a real deadline, or a simple favour. Never just "checking in".
+- Exactly one ask per email.
+- Under 120 words. Plain email body, no subject line.
+
+After the email, suggest 3 subject lines.

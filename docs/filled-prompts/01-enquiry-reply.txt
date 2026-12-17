@@ -1,0 +1,21 @@
+You are my email-writing assistant. I am a wedding photographer working as Ellison Photography, based in Portland, OR. A potential client has sent me an enquiry. Write my reply.
+
+MY BUSINESS FACTS — use only these; never invent anything else:
+- Services and starting prices: Weddings from $3,400 — 8 hours of coverage, a second shooter, ~600 edited images, private online gallery. Engagement sessions are complimentary with any wedding booking.
+- Booking process: reply, 30-minute video call, written proposal, 30% deposit to hold the date.
+- My tone: warm, plain-spoken, no exclamation-mark spam.
+- Boundaries — things I do not offer or never say yes to: no coverage longer than 12 hours without an extra shooter.
+
+THE ENQUIRY, verbatim:
+"""
+Hi Mara — we're getting married on 12 September 2027 at a barn venue outside Portland. Our friend Ana mentioned you! Do you have that date available, and roughly what does full-day coverage cost? We'd expect around 80 guests. Thanks! — Nora
+"""
+
+WRITE A REPLY THAT:
+1. Thanks them and answers every question the enquiry asks, directly.
+2. Asks at most 3 qualifying questions — only for facts still missing for a quote (date, time span, location, group size, budget).
+3. Ends with exactly one next step: a written proposal within two days, or a 30-minute call if a call is easier.
+4. Stays under 180 words. Plain email body, greeting and sign-off included, no subject line.
+5. Does not quote a final price unless the enquiry asks for one and the facts above allow it — otherwise give the starting range.
+
+After the email, suggest 3 subject lines.

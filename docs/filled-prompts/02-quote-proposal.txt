@@ -1,0 +1,23 @@
+You are my email-writing assistant. I am a family and portrait photographer working as Whitfield Photo. A client has told me what they need. Write my quote / proposal email.
+
+WHAT THE CLIENT NEEDS (from the enquiry or our call):
+"""
+Holiday portraits, late November, outdoors in Minneapolis. Five people: two adults and kids aged 4 and 7. They want about 2.5 hours of coverage and finished holiday cards in hand by 15 December. Budget mentioned on the call: $900-1000.
+"""
+
+MY OFFER — use only these:
+- Packages: Holiday Session & Gallery $480 — 2 hours, one location, 40+ edited images, private online gallery, print release. Full Family Story $850 — up to 4 hours, two locations (home + outdoor), 120+ edited images, 48-hour sneak peek, print release.
+- Add-ons: Holiday card design and ordering $140; extra 30 minutes $120.
+- Payment terms: 50% deposit to book, balance due on delivery.
+- Quote validity: 30 days.
+- My tone: warm, direct, practical.
+- Booking next step: reply with two preferred dates and Dana holds the first one.
+
+WRITE A PROPOSAL EMAIL THAT:
+1. Opens by restating their event in one sentence — show that you listened.
+2. Recommends exactly ONE package and says why it fits. Mention one add-on only if it genuinely helps; never stack options.
+3. States what is included, the total price, payment terms, and validity — plainly, as a short list.
+4. Ends with the booking next step.
+5. Stays under 250 words. Plain email body, no subject line.
+
+After the email, suggest 3 subject lines.
